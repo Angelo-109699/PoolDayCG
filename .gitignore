@@ -1,0 +1,34 @@
+# Visual Studio: arquivos temporários e de compilação
+.vs/
+**/.vs/
+BaseAppOGL/bin-int/
+BaseAppOGL/x64/
+BaseAppOGL/bin/Debug/*.exe
+BaseAppOGL/bin/Debug/*.pdb
+BaseAppOGL/bin/Debug/*.ilk
+BaseAppOGL/bin/Debug/*.exp
+BaseAppOGL/bin/Debug/*.lib
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Gerados ao rodar a aplicação
+BaseAppOGL/imgui.ini
+BaseAppOGL/OpenGL_Info.txt
+
+# Sobras do modelo antigo (não usado mais)
+BaseAppOGL/_ref_top.png
+BaseAppOGL/_blender/PoolDay_modelo_antigo.3ds
+BaseAppOGL/Scenes/PoolDay/Mapa/PoolDay_original.3ds
+
+# Testes da pasta do Blender
+BaseAppOGL/_blender/teste.3ds
+BaseAppOGL/_blender/mapa.obj
+BaseAppOGL/_blender/mapa.mtl
+BaseAppOGL/_blender/r_*.png
+*.blend1
+
+# Sistema
+Thumbs.db
+desktop.ini
